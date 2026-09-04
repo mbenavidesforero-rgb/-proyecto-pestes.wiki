@@ -1,0 +1,4 @@
+**Welcome to the -proyecto-pestes wiki!**
+in this work we want to talk about it of our project and your diferents funtions!
+<img width="191" height="148" alt="download" src="https://github.com/user-attachments/assets/3a48e1b9-c178-4af4-b785-df3c036fb319" />
+In your day-to-day life, you’ll often feel and sense various things happening, but regardless of that, the importance of the reason we live—which is nature—has gradually faded. Nature, in the face of difficulties, has revealed major problems, and that’s why we were inspired to create this project: a solution that goes beyond what we think and blends creativity with engineering —and all of this comes together to form our solution. That’s why today we don’t just want to leave a legacy; we want to show that nature is more than just a legacy—it’s the reflection and action within a community that bring about change little by little, even if we don’t realize it.
